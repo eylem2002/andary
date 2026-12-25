@@ -60,12 +60,12 @@
     "@eslint/js": "10.0.1",
     "@fontsource/overpass": "5.3.1",
     "@fontsource/overpass-mono": "5.3.1",
-    "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
-    "@types/three": "0.187.0",
-    "eslint": "10.16.0",
-    "globals": "17.15.0",
-    "three": "0.187.0",
-    "typescript": "7.0.2"
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/three": "0.188.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "three": "0.188.0",
+    "typescript": "7.1.2"
   }
 }
